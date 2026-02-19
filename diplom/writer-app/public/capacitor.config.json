@@ -1,0 +1,5 @@
+{
+  "appId": "com.example.writerapp",
+  "appName": "Writer App",
+  "webDir": "dist"
+}

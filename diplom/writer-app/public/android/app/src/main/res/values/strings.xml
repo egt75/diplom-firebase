@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Writer App</string>
+    <string name="title_activity_main">Writer App</string>
+    <string name="package_name">com.example.writerapp</string>
+    <string name="custom_url_scheme">com.example.writerapp</string>
+</resources>
